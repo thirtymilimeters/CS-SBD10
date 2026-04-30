@@ -6,14 +6,14 @@
       "use": "@vercel/react"
     },
     {
-      "src": "backend/server.js",  // Menggunakan server.js di backend
+      "src": "backend/index.js",
       "use": "@vercel/node"
     }
   ],
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "backend/server.js"
+      "dest": "backend/index.js"
     },
     {
       "src": "/(.*)",
